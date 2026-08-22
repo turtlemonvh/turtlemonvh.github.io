@@ -9,10 +9,11 @@ This branch contains the source code for the site. For docs on how this was set 
 Run develop sever. Visit site at: http://localhost:8000/
 
 ```bash
-# Build
+## Build
+# See: https://getpelican.com/
 pelican
 
-# Build, serve on port 8000, listen for changes
+# Serve on port 8000, listen for changes
 pelican --listen
 ```
 
@@ -32,6 +33,10 @@ git push origin source
 
 ```bash
 # Install with all submodules loaded
+git checkout source
+
+## Update theme
+# https://github.com/alexandrevicenzi/Flex
 git submodule update --init --recursive
 
 # Make directory for storing rendered html
@@ -55,13 +60,10 @@ conda create -n blog python
 conda activate blog
 
 # Install python deps
-pip -r requirements.txt
+pip install -r requirements.txt
 
-## Update theme
-# https://github.com/alexandrevicenzi/Flex
-# Originally : git submodule add git@github.com:alexandrevicenzi/Flex.git pelican-themes/Flex
-git submodule update --init
-git checkout source
+# Build
+pelican
 
 # Startup dev server
 pelican --listen
