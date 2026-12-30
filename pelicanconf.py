@@ -26,7 +26,8 @@ DEFAULT_METADATA = {
 }
 
 PATH = 'content'
-STATIC_PATHS = ['images', 'pdfs']
+STATIC_PATHS = ['images', 'pdfs', 'static']
+CUSTOM_CSS = 'static/custom.css'
 
 TIMEZONE = 'America/New_York'
 
@@ -41,17 +42,16 @@ AUTHOR_FEED_RSS = None
 
 # Blogroll
 LINKS = (
-    ('about.me', 'https://about.me/turtlemonvh'),
-    ('resume', 'https://www.dropbox.com/scl/fi/iqwp08l5mlb0gnv3kq5dm/TVH-Resume-2023-09-09.pdf?rlkey=4ixwskt3m9f4ceqcnnes2hrfn&raw=1'),
-    ('old blog', 'http://turtle-philosophy.blogspot.com/'),
+    ('hire me', 'https://vhsdsolutions.com/'),
+    ('resume', 'https://www.dropbox.com/scl/fi/sli8ku78vekeug30whpte/TVH-Resume-2026-09-09.pdf?rlkey=2bodj0lod36ib72s0vm5mmr5r&st=8byf6og1&raw=1'),
 )
 
 # Social widget
 SOCIAL = (
-    ('twitter', 'https://twitter.com/turtlemonvh'),
+    # Font Awesome 6.1.1 in the Flex theme has no X icon; content/static/custom.css adds it
+    ('x-twitter', 'https://x.com/turtlemonvh'),
     ('github', 'https://github.com/turtlemonvh'),
     ('linkedin', 'https://www.linkedin.com/in/vanheetm'),
-    ('bitbucket', 'https://bitbucket.org/turtlemonvh/'),
     ('stack-overflow', 'http://stackoverflow.com/users/790075/turtlemonvh'),
 )
 

@@ -4,3 +4,4 @@
 output/
 credentials.json
 
+.claude/worktrees/
