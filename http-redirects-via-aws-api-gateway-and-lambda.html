@@ -10,21 +10,23 @@
 
   <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,400;0,700;1,400&family=Source+Sans+Pro:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" type="text/css" href="https://turtlemonvh.github.io/theme/stylesheet/style.min.css">
+    <link rel="stylesheet" type="text/css" href="http://turtlemonvh.github.io/theme/stylesheet/style.min.css">
 
 
     <link id="pygments-light-theme" rel="stylesheet" type="text/css"
-          href="https://turtlemonvh.github.io/theme/pygments/github.min.css">
+          href="http://turtlemonvh.github.io/theme/pygments/github.min.css">
 
 
 
-  <link rel="stylesheet" type="text/css" href="https://turtlemonvh.github.io/theme/font-awesome/css/fontawesome.css">
-  <link rel="stylesheet" type="text/css" href="https://turtlemonvh.github.io/theme/font-awesome/css/brands.css">
-  <link rel="stylesheet" type="text/css" href="https://turtlemonvh.github.io/theme/font-awesome/css/solid.css">
+  <link rel="stylesheet" type="text/css" href="http://turtlemonvh.github.io/theme/font-awesome/css/fontawesome.css">
+  <link rel="stylesheet" type="text/css" href="http://turtlemonvh.github.io/theme/font-awesome/css/brands.css">
+  <link rel="stylesheet" type="text/css" href="http://turtlemonvh.github.io/theme/font-awesome/css/solid.css">
+
+  <link rel="stylesheet" type="text/css" href="http://turtlemonvh.github.io/static/custom.css">
 
 
 
-
+  <link href="http://turtlemonvh.github.io/feeds/all.atom.xml" type="application/atom+xml" rel="alternate" title="Systems Doing Atom">
 
 
 
@@ -44,11 +46,11 @@
   <meta property="og:title" content="HTTP redirects via AWS API Gateway and Lambda"/>
   <meta property="og:description" content="This article is a bit messy since I&#39;m experimenting with less editing to get content out a little faster for smaller projects. Feedback on the value of this format would be helpful, e.g. if it is too messy to be coherent / useful. Instead of purchasing new custom domains for …"/>
   <meta property="og:locale" content="en_US"/>
-  <meta property="og:url" content="https://turtlemonvh.github.io/http-redirects-via-aws-api-gateway-and-lambda.html"/>
+  <meta property="og:url" content="http://turtlemonvh.github.io/http-redirects-via-aws-api-gateway-and-lambda.html"/>
   <meta property="og:type" content="article"/>
   <meta property="article:published_time" content="2019-05-25 18:00:00-04:00"/>
   <meta property="article:modified_time" content="2019-05-27 10:00:00-04:00"/>
-  <meta property="article:author" content="https://turtlemonvh.github.io/author/turtlemonvh.html">
+  <meta property="article:author" content="http://turtlemonvh.github.io/author/turtlemonvh.html">
   <meta property="article:section" content="Articles"/>
   <meta property="article:tag" content="api"/>
   <meta property="article:tag" content="dns"/>
@@ -65,12 +67,12 @@
 
 <aside>
   <div>
-    <a href="https://turtlemonvh.github.io/">
+    <a href="http://turtlemonvh.github.io/">
       <img src="//s.gravatar.com/avatar/fdb8ce54c398b1aa794833a601507361?s=120" alt="Systems Doing" title="Systems Doing">
     </a>
 
     <h1>
-      <a href="https://turtlemonvh.github.io/">Systems Doing</a>
+      <a href="http://turtlemonvh.github.io/">Systems Doing</a>
     </h1>
 
     <p>Looking for beauty in the complex and the simple.</p>
@@ -82,35 +84,32 @@
 
             <li>
               <a target="_self"
-                 href="https://turtlemonvh.github.io/pages/home.html">
+                 href="http://turtlemonvh.github.io/pages/home.html">
                 Home
               </a>
             </li>
             <li>
               <a target="_self"
-                 href="https://turtlemonvh.github.io/pages/projects.html">
+                 href="http://turtlemonvh.github.io/pages/projects.html">
                 Projects
               </a>
             </li>
 
           <li>
-            <a target="_self" href="https://about.me/turtlemonvh" >about.me</a>
+            <a target="_self" href="https://vhsdsolutions.com/" >hire me</a>
           </li>
           <li>
-            <a target="_self" href="https://www.dropbox.com/scl/fi/iqwp08l5mlb0gnv3kq5dm/TVH-Resume-2023-09-09.pdf?rlkey=4ixwskt3m9f4ceqcnnes2hrfn&raw=1" >resume</a>
-          </li>
-          <li>
-            <a target="_self" href="http://turtle-philosophy.blogspot.com/" >old blog</a>
+            <a target="_self" href="https://www.dropbox.com/scl/fi/sli8ku78vekeug30whpte/TVH-Resume-2026-09-09.pdf?rlkey=2bodj0lod36ib72s0vm5mmr5r&st=8byf6og1&raw=1" >resume</a>
           </li>
       </ul>
     </nav>
 
     <ul class="social">
       <li>
-        <a class="sc-twitter"
-           href="https://twitter.com/turtlemonvh"
+        <a class="sc-x-twitter"
+           href="https://x.com/turtlemonvh"
            target="_blank">
-          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-x-twitter"></i>
         </a>
       </li>
       <li>
@@ -125,13 +124,6 @@
            href="https://www.linkedin.com/in/vanheetm"
            target="_blank">
           <i class="fa-brands fa-linkedin"></i>
-        </a>
-      </li>
-      <li>
-        <a class="sc-bitbucket"
-           href="https://bitbucket.org/turtlemonvh/"
-           target="_blank">
-          <i class="fa-brands fa-bitbucket"></i>
         </a>
       </li>
       <li>
@@ -153,7 +145,7 @@
       
     <h1 id="http-redirects-via-aws-api-gateway-and-lambda">HTTP redirects via AWS API Gateway and Lambda</h1>
     <p>
-      Posted on Sat 25 May 2019 in <a href="https://turtlemonvh.github.io/category/articles.html">Articles</a>
+      Posted on Sat 25 May 2019 in <a href="http://turtlemonvh.github.io/category/articles.html">Articles</a>
 
     </p>
   </header>
@@ -166,9 +158,9 @@
 <p>Instead of purchasing new custom domains for each of my side projects, I decided to start hosting more resources under 1 common domain name.  I purchased <code>vhtech.net</code> for this purpose.</p>
 <p>I wanted to make <code>blog.vhtech.net</code> redirect to <code>turtlemonvh.github.io</code>.  My first attempt was adding a CNAME record, but this didn't work because of cross resource / virtual host issues with the way github serves their pages.  I know that <a href="https://help.github.com/en/articles/using-a-custom-domain-with-github-pages">github pages supports custom domains</a>, but I still want to keep the <code>turtlemonvh.github.io</code> address, so I decided to set up a simple http redirect instead.</p>
 <p>Also, I figured this would be a nice way to learn a bit more about AWS Lambda functions and API Gateway.  My Lambda function looks like this (which is a port of <a href="https://gist.github.com/DavidWells/99216c20cdb3df334d5b98ff19644fa2">this nodejs version</a> with a little extra path handling):</p>
-<div class="highlight"><pre><span></span><code><span class="kn">import</span> <span class="nn">json</span>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
 
-<span class="k">def</span> <span class="nf">lambda_handler</span><span class="p">(</span><span class="n">event</span><span class="p">,</span> <span class="n">context</span><span class="p">):</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">lambda_handler</span><span class="p">(</span><span class="n">event</span><span class="p">,</span> <span class="n">context</span><span class="p">):</span>
     <span class="c1"># https://docs.aws.amazon.com/lambda/latest/dg/with-on-demand-https.html</span>
     <span class="n">path</span> <span class="o">=</span> <span class="n">event</span><span class="p">[</span><span class="s1">&#39;path&#39;</span><span class="p">]</span>
     <span class="k">return</span> <span class="p">{</span>
@@ -442,11 +434,11 @@ X-Amz-Cf-Id: 411tPFqGdyHOFjJb7YWas8OCssEXNiak6CPl_Y2A020t9F7EEyZyWw==
   </div>
   <div class="tag-cloud">
     <p>
-      <a href="https://turtlemonvh.github.io/tag/api.html">api</a>
-      <a href="https://turtlemonvh.github.io/tag/dns.html">dns</a>
-      <a href="https://turtlemonvh.github.io/tag/aws-api-gateway.html">aws-api-gateway</a>
-      <a href="https://turtlemonvh.github.io/tag/aws-lambda.html">aws-lambda</a>
-      <a href="https://turtlemonvh.github.io/tag/this-blog.html">this-blog</a>
+      <a href="http://turtlemonvh.github.io/tag/api.html">api</a>
+      <a href="http://turtlemonvh.github.io/tag/dns.html">dns</a>
+      <a href="http://turtlemonvh.github.io/tag/aws-api-gateway.html">aws-api-gateway</a>
+      <a href="http://turtlemonvh.github.io/tag/aws-lambda.html">aws-lambda</a>
+      <a href="http://turtlemonvh.github.io/tag/this-blog.html">this-blog</a>
     </p>
   </div>
 
@@ -482,7 +474,7 @@ Built with <a href="http://getpelican.com" target="_blank">Pelican</a> using <a 
   "@context" : "http://schema.org",
   "@type" : "Blog",
   "name": " Systems Doing ",
-  "url" : "https://turtlemonvh.github.io",
+  "url" : "http://turtlemonvh.github.io",
   "image": "//s.gravatar.com/avatar/fdb8ce54c398b1aa794833a601507361?s=120",
   "description": "Thoughts and writings"
 }

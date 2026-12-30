@@ -10,21 +10,23 @@
 
   <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,400;0,700;1,400&family=Source+Sans+Pro:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" type="text/css" href="https://turtlemonvh.github.io/theme/stylesheet/style.min.css">
+    <link rel="stylesheet" type="text/css" href="http://turtlemonvh.github.io/theme/stylesheet/style.min.css">
 
 
     <link id="pygments-light-theme" rel="stylesheet" type="text/css"
-          href="https://turtlemonvh.github.io/theme/pygments/github.min.css">
+          href="http://turtlemonvh.github.io/theme/pygments/github.min.css">
 
 
 
-  <link rel="stylesheet" type="text/css" href="https://turtlemonvh.github.io/theme/font-awesome/css/fontawesome.css">
-  <link rel="stylesheet" type="text/css" href="https://turtlemonvh.github.io/theme/font-awesome/css/brands.css">
-  <link rel="stylesheet" type="text/css" href="https://turtlemonvh.github.io/theme/font-awesome/css/solid.css">
+  <link rel="stylesheet" type="text/css" href="http://turtlemonvh.github.io/theme/font-awesome/css/fontawesome.css">
+  <link rel="stylesheet" type="text/css" href="http://turtlemonvh.github.io/theme/font-awesome/css/brands.css">
+  <link rel="stylesheet" type="text/css" href="http://turtlemonvh.github.io/theme/font-awesome/css/solid.css">
+
+  <link rel="stylesheet" type="text/css" href="http://turtlemonvh.github.io/static/custom.css">
 
 
 
-
+  <link href="http://turtlemonvh.github.io/feeds/all.atom.xml" type="application/atom+xml" rel="alternate" title="Systems Doing Atom">
 
 
 
@@ -44,11 +46,11 @@
   <meta property="og:title" content="Using python to transform and filter data in bash pipes"/>
   <meta property="og:description" content="I&#39;ve long been a fan of bash pipes and the unix philosophy of composability. The text stream interface is so simple to extend and build upon that once you create a simple command line tool that works over stdin and stdout you suddenly have interoperability with a tremendous number of …"/>
   <meta property="og:locale" content="en_US"/>
-  <meta property="og:url" content="https://turtlemonvh.github.io/using-python-to-transform-and-filter-data-in-bash-pipes.html"/>
+  <meta property="og:url" content="http://turtlemonvh.github.io/using-python-to-transform-and-filter-data-in-bash-pipes.html"/>
   <meta property="og:type" content="article"/>
   <meta property="article:published_time" content="2020-04-30 09:30:00-04:00"/>
   <meta property="article:modified_time" content=""/>
-  <meta property="article:author" content="https://turtlemonvh.github.io/author/turtlemonvh.html">
+  <meta property="article:author" content="http://turtlemonvh.github.io/author/turtlemonvh.html">
   <meta property="article:section" content="Articles"/>
   <meta property="article:tag" content="bash"/>
   <meta property="article:tag" content="python"/>
@@ -63,12 +65,12 @@
 
 <aside>
   <div>
-    <a href="https://turtlemonvh.github.io/">
+    <a href="http://turtlemonvh.github.io/">
       <img src="//s.gravatar.com/avatar/fdb8ce54c398b1aa794833a601507361?s=120" alt="Systems Doing" title="Systems Doing">
     </a>
 
     <h1>
-      <a href="https://turtlemonvh.github.io/">Systems Doing</a>
+      <a href="http://turtlemonvh.github.io/">Systems Doing</a>
     </h1>
 
     <p>Looking for beauty in the complex and the simple.</p>
@@ -80,35 +82,32 @@
 
             <li>
               <a target="_self"
-                 href="https://turtlemonvh.github.io/pages/home.html">
+                 href="http://turtlemonvh.github.io/pages/home.html">
                 Home
               </a>
             </li>
             <li>
               <a target="_self"
-                 href="https://turtlemonvh.github.io/pages/projects.html">
+                 href="http://turtlemonvh.github.io/pages/projects.html">
                 Projects
               </a>
             </li>
 
           <li>
-            <a target="_self" href="https://about.me/turtlemonvh" >about.me</a>
+            <a target="_self" href="https://vhsdsolutions.com/" >hire me</a>
           </li>
           <li>
-            <a target="_self" href="https://www.dropbox.com/scl/fi/iqwp08l5mlb0gnv3kq5dm/TVH-Resume-2023-09-09.pdf?rlkey=4ixwskt3m9f4ceqcnnes2hrfn&raw=1" >resume</a>
-          </li>
-          <li>
-            <a target="_self" href="http://turtle-philosophy.blogspot.com/" >old blog</a>
+            <a target="_self" href="https://www.dropbox.com/scl/fi/sli8ku78vekeug30whpte/TVH-Resume-2026-09-09.pdf?rlkey=2bodj0lod36ib72s0vm5mmr5r&st=8byf6og1&raw=1" >resume</a>
           </li>
       </ul>
     </nav>
 
     <ul class="social">
       <li>
-        <a class="sc-twitter"
-           href="https://twitter.com/turtlemonvh"
+        <a class="sc-x-twitter"
+           href="https://x.com/turtlemonvh"
            target="_blank">
-          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-x-twitter"></i>
         </a>
       </li>
       <li>
@@ -123,13 +122,6 @@
            href="https://www.linkedin.com/in/vanheetm"
            target="_blank">
           <i class="fa-brands fa-linkedin"></i>
-        </a>
-      </li>
-      <li>
-        <a class="sc-bitbucket"
-           href="https://bitbucket.org/turtlemonvh/"
-           target="_blank">
-          <i class="fa-brands fa-bitbucket"></i>
         </a>
       </li>
       <li>
@@ -151,7 +143,7 @@
       
     <h1 id="using-python-to-transform-and-filter-data-in-bash-pipes">Using python to transform and filter data in bash pipes</h1>
     <p>
-      Posted on Thu 30 April 2020 in <a href="https://turtlemonvh.github.io/category/articles.html">Articles</a>
+      Posted on Thu 30 April 2020 in <a href="http://turtlemonvh.github.io/category/articles.html">Articles</a>
 
     </p>
   </header>
@@ -183,9 +175,9 @@
   </div>
   <div class="tag-cloud">
     <p>
-      <a href="https://turtlemonvh.github.io/tag/bash.html">bash</a>
-      <a href="https://turtlemonvh.github.io/tag/python.html">python</a>
-      <a href="https://turtlemonvh.github.io/tag/tools.html">tools</a>
+      <a href="http://turtlemonvh.github.io/tag/bash.html">bash</a>
+      <a href="http://turtlemonvh.github.io/tag/python.html">python</a>
+      <a href="http://turtlemonvh.github.io/tag/tools.html">tools</a>
     </p>
   </div>
 
@@ -221,7 +213,7 @@ Built with <a href="http://getpelican.com" target="_blank">Pelican</a> using <a 
   "@context" : "http://schema.org",
   "@type" : "Blog",
   "name": " Systems Doing ",
-  "url" : "https://turtlemonvh.github.io",
+  "url" : "http://turtlemonvh.github.io",
   "image": "//s.gravatar.com/avatar/fdb8ce54c398b1aa794833a601507361?s=120",
   "description": "Thoughts and writings"
 }
