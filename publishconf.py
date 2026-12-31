@@ -22,3 +22,8 @@ DELETE_OUTPUT_DIRECTORY = True
 
 #DISQUS_SITENAME = ""
 #GOOGLE_ANALYTICS = ""
+
+# Don't render drafts in production builds; otherwise they land in
+# output/drafts/ and are publicly reachable once deployed.
+DRAFT_SAVE_AS = ''
+DRAFT_PAGE_SAVE_AS = ''
